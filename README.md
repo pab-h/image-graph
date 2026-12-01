@@ -17,13 +17,3 @@ cd Image-Graph
 ```bash
 uv sync
 ```
-
-## Estrutura do repositório
-
-
-* **`src/algorithms.py`**: Implementação dos algoritmos em grafos (construção do grafo a partir da matriz de pixels, busca em largura/profundidade para componentes conexas, e DFS com `low[]` para identificação de pontes e vértices de articulação).
-
-
-* **`src/main.py`**: Ponto de entrada para execução dos experimentos, extração de métricas estruturais e geração de saídas/visualizações.
-
-* **`notebooks/`**: Notebooks Jupyter para documentar experimentos, visualizações das regiões/componentes e comparações de modelos.
